@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+*.db
+*.sqlite
+data/crm/*.db
+data/crm.db
+data/rag_store.pkl
+data/eval_log.json
+*.log
+.pytest_cache/
+.coverage
+htmlcov/

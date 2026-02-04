@@ -1,0 +1,11 @@
+activity_id,account_id,type,date,outcome
+ACT01,A001,Call,2024-03-01,Positive
+ACT02,A002,Email,2024-03-05,Neutral
+ACT03,A003,Meeting,2024-03-10,Positive
+ACT04,A004,Call,2024-02-15,Negative
+ACT05,A005,Meeting,2024-03-12,Positive
+ACT06,A006,Email,2024-03-18,Neutral
+ACT07,A007,Call,2024-03-20,Positive
+ACT08,A008,Meeting,2024-03-22,Positive
+ACT09,A009,Email,2024-03-25,Neutral
+ACT10,A010,Call,2024-03-28,Neutral
